@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Platinum Credit Ltd - Flippable Card</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <div class="wrapper">
+    <div class="scene">
+      <div class="card" id="promoCard">
+
+        <!-- ================= FRONT SIDE ================= -->
+        <div class="card-face card-front">
+          <!-- Top-Left Logo -->
+          <div class="front-logo">
+            <img id="frontLogoImg" src="logo.png" alt="Platinum Credit @ 20 Logo" />
+          </div>
+
+          <!-- Main Representative Portrait Image -->
+          <div class="portrait-box">
+            <img id="portraitImg" src="portrait.jpg" alt="Representative Portrait" />
+          </div>
+
+          <!-- Right Info Panel -->
+          <div class="front-details">
+            <h1>CHECK OFF LOANS</h1>
+            <p class="eligibility">
+              Available to all Civil servants, county employees, TSC members and employees of selected private companies
+            </p>
+
+            <p class="highlight-offer">
+              ACCESS UPTO KSH1.4M FINANCING<br />
+              WITH YOUR PAYSLIP
+            </p>
+
+            <div class="requirements">
+              <h2>Requirements:</h2>
+              <ul>
+                <li>3 latest Payslips</li>
+                <li>Copy of National ID</li>
+                <li>1 Colored Passport Size Photo</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Bottom White Contact Strip -->
+          <div class="contact-strip">
+            <span class="contact-label">Contact:</span>
+            <span class="contact-value">0708 397 244 (Dan)</span>
+          </div>
+        </div>
+
+        <!-- ================= BACK SIDE ================= -->
+        <div class="card-face card-back">
+          <!-- Top Blue Header with Diagonal White & Blue Stripes -->
+          <div class="back-header">
+            <div class="back-logo">
+              <img id="backLogoImg" src="logo.png" alt="Platinum Credit @ 20 Logo" />
+            </div>
+            <div class="corner-accent"></div>
+          </div>
+
+          <!-- Middle White Content Area -->
+          <div class="back-body">
+            <h2>Get Financing For:</h2>
+
+            <div class="financing-grid">
+              <div class="fin-item"><span class="sq"></span> Education</div>
+              <div class="fin-item"><span class="sq"></span> Acquiring Land</div>
+              <div class="fin-item"><span class="sq"></span> Growing your business</div>
+              <div class="fin-item"><span class="sq"></span> Expanding your agribusiness</div>
+              <div class="fin-item"><span class="sq"></span> Importing your dream vehicle</div>
+              <div class="fin-item span-all">
+                <span class="sq"></span> Asset acquisition i.e motorbikes, water tanks and farm equipment
+              </div>
+            </div>
+
+            <div class="back-cta-row">
+              <span class="cash-24">Get Cash in 24 Hours</span>
+              <span class="ussd-code">Dial *619#</span>
+            </div>
+          </div>
+
+          <!-- Bottom Blue Social Media Bar -->
+          <div class="social-bar">
+            <div class="social-item">
+              <span class="soc-icon">
+                <svg viewBox="0 0 24 24" width="10" height="10" fill="currentColor">
+                  <path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3V3z"/>
+                </svg>
+              </span>
+              <span>Platinum Credit Kenya</span>
+            </div>
+
+            <div class="social-item">
+              <span class="soc-icon">
+                <svg viewBox="0 0 24 24" width="10" height="10" fill="currentColor">
+                  <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                </svg>
+              </span>
+              <span>@platinumcreditke</span>
+            </div>
+
+            <div class="social-item">
+              <span class="soc-icon">
+                <svg viewBox="0 0 24 24" width="10" height="10" fill="currentColor">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </span>
+              <span>Platinum Credit Limited</span>
+            </div>
+
+            <div class="social-item">
+              <span class="soc-icon">
+                <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+                </svg>
+              </span>
+              <span>@platinumcreditke</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="flipBtn" class="flip-control">↻ Flip Card</button>
+      <label class="flip-control secondary-btn">
+        📷 Portrait
+        <input type="file" id="portraitInput" accept="image/*" hidden />
+      </label>
+      <label class="flip-control secondary-btn">
+        🏷️ Logo
+        <input type="file" id="logoInput" accept="image/*" hidden />
+      </label>
+    </div>
+  </div> 
+
+  <script src="index.js"></script>
+</body>
+</html>
